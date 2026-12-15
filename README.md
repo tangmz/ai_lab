@@ -1,6 +1,6 @@
 # AI Engineering Lab
 
-[Ming Ze Tang](https://mingzetang.dev) teaches search and ranking through small Python implementations, worked calculations and experiments you can rerun.
+Learn how search algorithms rank results by working through the maths, running a small Python implementation and changing one assumption at a time. Created by [Ming Ze Tang](https://mingzetang.dev).
 
 ## How BM25 works
 
@@ -56,7 +56,18 @@ Choose **Restart Kernel and Run All Cells**. The curves should cross at approxim
 
 ## Maintaining a lesson
 
-Keep each topic in its own directory under its subject, following information_retrieval/bm25. Include a standalone module, unittest cases, a short run guide and an executed notebook. Use small, inspectable datasets and document tokenisation, tie handling and failure cases.
+Use `<subject>/<lesson>/` for each lesson. Follow [the BM25 example](information_retrieval/bm25/) and keep the files learners need together.
+
+| File | Purpose |
+| --- | --- |
+| `README.md` | State the question, run command and expected result |
+| `<lesson>.py` | Provide a runnable reference implementation |
+| `<lesson>.ipynb` | Show the derivation, executed examples and an experiment |
+| `test_*.py` | Check worked results, edge cases and agreement with the notebook |
+
+Keep shared checks in [tools/](tools/). Use small, inspectable datasets and document tie handling and failure cases. Run the tests from the lesson directory before submitting changes. For notebook changes, restart and run all cells, save the outputs, then run the headless check from the repository root.
+
+The notebook requirements pin direct dependencies. Transitive versions can change. When updating pins, install in a fresh environment and run `python -m pip check` before executing the notebooks.
 
 The optional [browser parity check](tools/check_parity.py) requires Node.js 24 and the companion MingZeTangHero checkout alongside this repository. The lessons and their tests run independently.
 

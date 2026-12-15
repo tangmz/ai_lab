@@ -7,6 +7,12 @@ from bm25 import search
 
 
 class WorkedExample(unittest.TestCase):
+    def test_crossover(self):
+        # Bracket the crossing shown on the notebook plot.
+        for b, winner in [(0.32575, 1), (0.32577, 0)]:
+            with self.subTest(b=b):
+                self.assertEqual(search("Belfast coffee", b=b)[0][1], winner)
+
     def test_scores(self):
         for (score, index), expected in zip(search("Belfast coffee"),
                                            [1.3198, 0.9970, 0.3973, 0], strict=True):
