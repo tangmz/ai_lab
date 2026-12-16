@@ -4,3 +4,11 @@ __pycache__/
 *.py[cod]
 .env
 .DS_Store
+
+# Local model caches and weights
+.cache/
+models--*/
+*.safetensors
+*.onnx
+pytorch_model*.bin
+*.pt

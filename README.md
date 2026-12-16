@@ -2,7 +2,16 @@
 
 Learn how search algorithms rank results by working through the maths, running a small Python implementation and changing one assumption at a time. Created by [Ming Ze Tang](https://mingzetang.dev).
 
-## How BM25 works
+## Module 01 — Information Retrieval
+
+Both tutorials use the same four fictional Belfast listings. Start with the length penalty in BM25, then change the query to a word that never appears in the collection.
+
+| Tutorial | Article | Python | Notebook | Run |
+| --- | --- | --- | --- | --- |
+| 01 · BM25 | [Why does BM25 prefer the shorter result?](https://www.mingzetang.dev/lab/information-retrieval/bm25) | [Ranker](information_retrieval/bm25/bm25.py) | [Worked example](information_retrieval/bm25/bm25.ipynb) | [Colab](https://colab.research.google.com/github/tangmz/ai_lab/blob/main/information_retrieval/bm25/bm25.ipynb) |
+| 02 · Semantic search | [Can you find coffee by searching for espresso?](https://www.mingzetang.dev/lab/information-retrieval/semantic-search) | [Encoder and scoring](information_retrieval/semantic_search/semantic_search.py) | [Worked example](information_retrieval/semantic_search/semantic_search.ipynb) | [Colab](https://colab.research.google.com/github/tangmz/ai_lab/blob/main/information_retrieval/semantic_search/semantic_search.ipynb) |
+
+### Tutorial 01 · BM25
 
 Why does **Belfast coffee** outrank **Coffee shops serving coffee near Belfast Central Station**? The second listing mentions coffee twice. With four documents and one adjustable length penalty, you can find the precise point where the winner changes.
 
@@ -17,7 +26,7 @@ Why does **Belfast coffee** outrank **Coffee shops serving coffee near Belfast C
 
 The notebook derives the scoring formula, plots both listings as the penalty changes and tests what happens when you edit a third listing. All four examples are fictional.
 
-### Run locally
+#### Run locally
 
 The ranker and tests use only the Python 3.10+ standard library. From an existing checkout start at the third command.
 
@@ -28,6 +37,10 @@ The ranker and tests use only the Python 3.10+ standard library. From an existin
 
 Expect the short title first at 1.3198 and the station listing second at 0.9970. Scores depend on the collection. They are unsuitable as probabilities.
 
+### Tutorial 02 · Semantic search
+
+For *espresso*, the station shop beats the tea shop by just 0.0154. For *flat white*, it finishes last. [Run MiniLM on CPU](information_retrieval/semantic_search/) to check all 24 website scores and try a one-word query expansion.
+
 ### Run the notebook
 
 Colab needs no checkout. For local use, create an isolated environment with Python 3.14 (the tested notebook environment).
@@ -37,22 +50,17 @@ Colab needs no checkout. For local use, create an isolated environment with Pyth
 Activate with `.venv\Scripts\Activate.ps1` in PowerShell or `source .venv/bin/activate` on macOS and Linux.
 
     python -m pip install -r requirements-notebook.txt
-    python -m jupyterlab information_retrieval/bm25/bm25.ipynb
+    python -m pip install -r information_retrieval/semantic_search/requirements.txt
+    python -m pip check
+    python -m jupyterlab
 
-Choose **Restart Kernel and Run All Cells**. The curves should cross at approximately `b = 0.32576`. For a headless check, run `python tools/verify_notebooks.py`.
+Skip the second install for BM25 alone. Open either notebook and choose **Restart Kernel and Run All Cells**. The BM25 curves cross near `b = 0.32576`. The semantic notebook checks the model against the website fixture. Its first run needs internet access for the model download.
 
-## Curriculum
+With both sets of dependencies installed, run the full suite from the repository root.
 
-| Area | First question | Status |
-| --- | --- | --- |
-| Information retrieval | [How does BM25 rank short and long documents?](information_retrieval/bm25/) | Lesson 01 |
-| Entity resolution and relationship extraction | Do two names refer to the same company? | Planned |
-| Knowledge graphs | Which paths support a claim? | Planned |
-| Recommendation systems and ranking | How should we evaluate a shortlist? | Planned |
-| Tabular machine learning | What information was available at prediction time? | Planned |
-| Statistical and predictive modelling | How reliable is a forecast interval? | Planned |
-| Generative AI | Which claims are grounded in retrieved evidence? | Planned |
-| Agentic AI frameworks | When should an agent stop and ask for review? | Planned |
+    python -m unittest discover -s information_retrieval/bm25 -v
+    python -m unittest discover -s information_retrieval/semantic_search -v
+    python tools/verify_notebooks.py
 
 ## Maintaining a lesson
 
