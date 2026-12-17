@@ -1,0 +1,158 @@
+{
+  "documents": {
+    "D1": "Belfast coffee",
+    "D2": "Coffee shops serving coffee near Belfast Central Station",
+    "D3": "Belfast walking tours",
+    "D4": "Tea and cakes",
+    "D5": "Belfast bakery with takeaway espresso",
+    "D6": "Flat white and espresso bar at Belfast Central Station",
+    "D7": "Station walking tour and rail history",
+    "D8": "Belfast tea room with cakes and flat whites"
+  },
+  "scale": [
+    "irrelevant",
+    "marginal",
+    "relevant",
+    "highly relevant"
+  ],
+  "queries": {
+    "coffee": {
+      "text": "Belfast coffee",
+      "grades": {
+        "D1": 3,
+        "D2": 3,
+        "D3": 0,
+        "D4": 0,
+        "D5": 2,
+        "D6": 3,
+        "D7": 0,
+        "D8": 1
+      },
+      "reasons": {
+        "D1": "Exact city and category",
+        "D2": "City and coffee shop",
+        "D3": "Tour only",
+        "D4": "No coffee stated",
+        "D5": "Local espresso option",
+        "D6": "Local dedicated bar",
+        "D7": "Rail history only",
+        "D8": "Single coffee drink in a tea room"
+      }
+    },
+    "station": {
+      "text": "Coffee near a train station",
+      "grades": {
+        "D1": 1,
+        "D2": 3,
+        "D3": 0,
+        "D4": 0,
+        "D5": 0,
+        "D6": 3,
+        "D7": 0,
+        "D8": 0
+      },
+      "reasons": {
+        "D1": "City coffee, distance unknown",
+        "D2": "Explicit shop near station",
+        "D3": "No coffee",
+        "D4": "No coffee",
+        "D5": "No station stated",
+        "D6": "Bar at station",
+        "D7": "No coffee",
+        "D8": "No station stated"
+      }
+    },
+    "tour": {
+      "text": "Walking tours in Belfast",
+      "grades": {
+        "D1": 0,
+        "D2": 0,
+        "D3": 3,
+        "D4": 0,
+        "D5": 0,
+        "D6": 0,
+        "D7": 2,
+        "D8": 0
+      },
+      "reasons": {
+        "D1": "No tour",
+        "D2": "No tour",
+        "D3": "Exact local activity",
+        "D4": "No tour",
+        "D5": "No tour",
+        "D6": "No tour",
+        "D7": "Station walk, city unspecified",
+        "D8": "No tour"
+      }
+    },
+    "tea": {
+      "text": "Tea and cakes",
+      "grades": {
+        "D1": 0,
+        "D2": 0,
+        "D3": 0,
+        "D4": 3,
+        "D5": 0,
+        "D6": 0,
+        "D7": 0,
+        "D8": 3
+      },
+      "reasons": {
+        "D1": "No tea or cake",
+        "D2": "No tea or cake",
+        "D3": "Tour only",
+        "D4": "Exact pair",
+        "D5": "Bakery without tea or explicit cakes",
+        "D6": "No tea or cake",
+        "D7": "Tour only",
+        "D8": "Both stated"
+      }
+    },
+    "espresso": {
+      "text": "Espresso",
+      "grades": {
+        "D1": 1,
+        "D2": 1,
+        "D3": 0,
+        "D4": 0,
+        "D5": 2,
+        "D6": 3,
+        "D7": 0,
+        "D8": 0
+      },
+      "reasons": {
+        "D1": "Coffee category only",
+        "D2": "Coffee category only",
+        "D3": "Tour only",
+        "D4": "No coffee",
+        "D5": "Explicit takeaway option",
+        "D6": "Dedicated espresso bar",
+        "D7": "Tour only",
+        "D8": "Flat white alone does not promise standalone espresso"
+      }
+    },
+    "flat": {
+      "text": "Flat white",
+      "grades": {
+        "D1": 1,
+        "D2": 1,
+        "D3": 0,
+        "D4": 0,
+        "D5": 1,
+        "D6": 3,
+        "D7": 0,
+        "D8": 3
+      },
+      "reasons": {
+        "D1": "Coffee category only",
+        "D2": "Coffee category only",
+        "D3": "Tour only",
+        "D4": "No coffee",
+        "D5": "Espresso suggests a possible lead",
+        "D6": "Explicit drink",
+        "D7": "Tour only",
+        "D8": "Explicit drink"
+      }
+    }
+  }
+}

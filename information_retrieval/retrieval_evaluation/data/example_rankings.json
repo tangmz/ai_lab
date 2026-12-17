@@ -1,0 +1,202 @@
+{
+  "options": {
+    "threshold": 2,
+    "gain": "exponential",
+    "denominator": "all"
+  },
+  "absoluteTolerance": 1e-12,
+  "unjudged": 0,
+  "precisionDenominator": "k",
+  "ties": "ascending string ID",
+  "cases": [
+    {
+      "id": "A1",
+      "query": "espresso",
+      "k": 3,
+      "ranking": [
+        "D6",
+        "D3",
+        "D1"
+      ]
+    },
+    {
+      "id": "A2",
+      "query": "espresso",
+      "k": 3,
+      "ranking": [
+        "D3",
+        "D1",
+        "D6"
+      ]
+    },
+    {
+      "id": "B1",
+      "query": "espresso",
+      "k": 3,
+      "ranking": [
+        "D6",
+        "D5",
+        "D3"
+      ]
+    },
+    {
+      "id": "B2",
+      "query": "espresso",
+      "k": 3,
+      "ranking": [
+        "D3",
+        "D5",
+        "D6"
+      ]
+    },
+    {
+      "id": "C1",
+      "query": "espresso",
+      "k": 3,
+      "ranking": [
+        "D6",
+        "D5",
+        "D3"
+      ]
+    },
+    {
+      "id": "C2",
+      "query": "espresso",
+      "k": 3,
+      "ranking": [
+        "D6",
+        "D3",
+        "D5"
+      ]
+    },
+    {
+      "id": "D1",
+      "query": "espresso",
+      "k": 3,
+      "ranking": [
+        "D6",
+        "D5",
+        "D3"
+      ]
+    },
+    {
+      "id": "D2",
+      "query": "espresso",
+      "k": 3,
+      "ranking": [
+        "D5",
+        "D6",
+        "D3"
+      ]
+    },
+    {
+      "id": "E",
+      "query": "espresso",
+      "k": 5,
+      "ranking": [
+        "D1",
+        "D3",
+        "D4",
+        "D7",
+        "D2",
+        "D5",
+        "D6",
+        "D8"
+      ]
+    },
+    {
+      "id": "F",
+      "query": "espresso",
+      "k": 3,
+      "ranking": [
+        "D3",
+        "D4",
+        "D7"
+      ]
+    },
+    {
+      "id": "G1",
+      "query": "espresso",
+      "k": 3,
+      "ranking": [
+        "D6",
+        "D3",
+        "D4"
+      ]
+    },
+    {
+      "id": "G2",
+      "query": "espresso",
+      "k": 3,
+      "ranking": [
+        "D3",
+        "D5",
+        "D6"
+      ]
+    },
+    {
+      "id": "short",
+      "query": "espresso",
+      "k": 3,
+      "ranking": [
+        "D6"
+      ]
+    },
+    {
+      "id": "empty",
+      "query": "espresso",
+      "k": 3,
+      "ranking": []
+    },
+    {
+      "id": "city",
+      "query": "coffee",
+      "k": 3,
+      "ranking": [
+        "D1",
+        "D2",
+        "D5"
+      ]
+    },
+    {
+      "id": "rail",
+      "query": "station",
+      "k": 3,
+      "ranking": [
+        "D1",
+        "D6",
+        "D2"
+      ]
+    },
+    {
+      "id": "walk",
+      "query": "tour",
+      "k": 3,
+      "ranking": [
+        "D7",
+        "D3",
+        "D1"
+      ]
+    },
+    {
+      "id": "cake",
+      "query": "tea",
+      "k": 3,
+      "ranking": [
+        "D4",
+        "D8",
+        "D1"
+      ]
+    },
+    {
+      "id": "drink",
+      "query": "flat",
+      "k": 3,
+      "ranking": [
+        "D1",
+        "D6",
+        "D8"
+      ]
+    }
+  ]
+}

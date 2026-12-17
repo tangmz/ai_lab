@@ -1,1 +1,5 @@
 * text=auto eol=lf
+
+# Preserve the approved source bytes across checkouts.
+/CURRICULUM.md -text
+/EDITORIAL_GUIDELINES.md -text

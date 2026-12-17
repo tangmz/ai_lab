@@ -4,12 +4,15 @@ Learn how search algorithms rank results by working through the maths, running a
 
 ## Module 01 — Information Retrieval
 
-Both tutorials use the same four fictional Belfast listings. Start with the length penalty in BM25, then change the query to a word that never appears in the collection.
+[Curriculum](CURRICULUM.md) · [Editorial guidelines](EDITORIAL_GUIDELINES.md) · [Module guide](information_retrieval/)
+
+The first two tutorials share four fictional Belfast listings. The third extends them and evaluates BM25 on SciFact. Start with the length penalty in BM25, then change the query to a word that never appears in the collection.
 
 | Tutorial | Article | Python | Notebook | Run |
 | --- | --- | --- | --- | --- |
 | 01 · BM25 | [Why does BM25 prefer the shorter result?](https://www.mingzetang.dev/lab/information-retrieval/bm25) | [Ranker](information_retrieval/bm25/bm25.py) | [Worked example](information_retrieval/bm25/bm25.ipynb) | [Colab](https://colab.research.google.com/github/tangmz/ai_lab/blob/main/information_retrieval/bm25/bm25.ipynb) |
 | 02 · Semantic search | [Can you find coffee by searching for espresso?](https://www.mingzetang.dev/lab/information-retrieval/semantic-search) | [Encoder and scoring](information_retrieval/semantic_search/semantic_search.py) | [Worked example](information_retrieval/semantic_search/semantic_search.ipynb) | [Colab](https://colab.research.google.com/github/tangmz/ai_lab/blob/main/information_retrieval/semantic_search/semantic_search.ipynb) |
+| 03 · Retrieval evaluation | How do we know whether a search engine is actually good? (Article forthcoming) | [Evaluator](information_retrieval/retrieval_evaluation/) | [Worked example](information_retrieval/retrieval_evaluation/retrieval_evaluation.ipynb) | [Colab](https://colab.research.google.com/github/tangmz/ai_lab/blob/main/information_retrieval/retrieval_evaluation/retrieval_evaluation.ipynb) |
 
 ### Tutorial 01 · BM25
 
@@ -51,15 +54,18 @@ Activate with `.venv\Scripts\Activate.ps1` in PowerShell or `source .venv/bin/ac
 
     python -m pip install -r requirements-notebook.txt
     python -m pip install -r information_retrieval/semantic_search/requirements.txt
+    python -m pip install -r information_retrieval/retrieval_evaluation/requirements.txt
     python -m pip check
     python -m jupyterlab
 
-Skip the second install for BM25 alone. Open either notebook and choose **Restart Kernel and Run All Cells**. The BM25 curves cross near `b = 0.32576`. The semantic notebook checks the model against the website fixture. Its first run needs internet access for the model download.
+For BM25 alone, install only the shared notebook requirements. Open any notebook and choose **Restart Kernel and Run All Cells**. The BM25 curves cross near `b = 0.32576`. The semantic notebook checks the model against the website fixture. Its first run needs internet access for the model download.
 
-With both sets of dependencies installed, run the full suite from the repository root.
+With all dependencies installed, run the full suite from the repository root.
 
     python -m unittest discover -s information_retrieval/bm25 -v
     python -m unittest discover -s information_retrieval/semantic_search -v
+    python -m unittest discover -s information_retrieval/retrieval_evaluation -v
+    python information_retrieval/retrieval_evaluation/evaluate.py
     python tools/verify_notebooks.py
 
 ## Maintaining a lesson
