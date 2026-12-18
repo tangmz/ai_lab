@@ -1,0 +1,75 @@
+{
+  "preparation": {
+    "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.14.3",
+    "torch": "2.15.0+cpu",
+    "threads": 6,
+    "batch": 16,
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "numpy": "2.5.5",
+    "cached_load_s": 0.520257500000298,
+    "tokenise_split_s": 5.011159599991515,
+    "first_query_s": 0.017229999997653067,
+    "first_s": 132.23709300003247,
+    "encoder_max_error": 7.450580596923828e-08,
+    "tails_s": 66.19699829997262,
+    "rss_bytes": 1190354944
+  },
+  "systems": {
+    "A": {
+      "build_s": 0.46285910002188757,
+      "bytes": 6267709,
+      "total": {
+        "median_ms": 7.1588000282645226,
+        "p95_ms": 13.691980030853301
+      }
+    },
+    "C": {
+      "build_s": 0.34364839998306707,
+      "bytes": 5058312,
+      "total": {
+        "median_ms": 5.75460001709871,
+        "p95_ms": 10.205659983330408
+      }
+    },
+    "B": {
+      "bytes": 7961088,
+      "encode": {
+        "median_ms": 9.235950012225658,
+        "p95_ms": 13.399484983528964
+      },
+      "retrieval": {
+        "median_ms": 1.3276500103529543,
+        "p95_ms": 1.795519990264438
+      },
+      "total": {
+        "median_ms": 10.581650014501065,
+        "p95_ms": 14.999234999413602
+      },
+      "max_cosine_error": 1.7562267884407845e-07,
+      "same_top10": 300,
+      "same_top100_sets": 300
+    },
+    "D": {
+      "bytes": 15043584,
+      "encode": {
+        "median_ms": 8.486500009894371,
+        "p95_ms": 13.046019981266001
+      },
+      "retrieval": {
+        "median_ms": 1.9331999938003719,
+        "p95_ms": 2.6130049838684504
+      },
+      "total": {
+        "median_ms": 10.457700002007186,
+        "p95_ms": 15.247575010289438
+      },
+      "max_cosine_error": 1.8894451669915213e-07,
+      "same_top10": 300,
+      "same_top100_sets": 300
+    }
+  },
+  "validation_rss_bytes": 620412928
+}

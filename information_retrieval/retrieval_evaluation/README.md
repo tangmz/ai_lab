@@ -1,6 +1,6 @@
 # How do we know whether a search engine is actually good?
 
-[Module 01](../) · 01.03 · [Notebook](retrieval_evaluation.ipynb) · [Colab](https://colab.research.google.com/github/tangmz/ai_lab/blob/main/information_retrieval/retrieval_evaluation/retrieval_evaluation.ipynb) · Article forthcoming
+[Module 01](../) · 01.03 · [Notebook](retrieval_evaluation.ipynb) · [Colab](https://colab.research.google.com/github/tangmz/ai_lab/blob/main/information_retrieval/retrieval_evaluation/retrieval_evaluation.ipynb) · [Article](https://www.mingzetang.dev/lab/information-retrieval/retrieval-evaluation)
 
 Two lists contain the same three results. Moving the espresso bar from first to third leaves recall at 1 and changes NDCG@3 from 0.9468 to 0.5741. Try B1 and B2 in the notebook. Then ask how often a scientific search engine returns any judged evidence within ten results.
 

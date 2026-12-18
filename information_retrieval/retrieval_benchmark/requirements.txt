@@ -1,0 +1,3 @@
+-r ../semantic_search/requirements.txt
+-r ../retrieval_evaluation/requirements.txt
+psutil==7.2.2

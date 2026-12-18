@@ -12,7 +12,8 @@ The first two tutorials share four fictional Belfast listings. The third extends
 | --- | --- | --- | --- | --- |
 | 01 · BM25 | [Why does BM25 prefer the shorter result?](https://www.mingzetang.dev/lab/information-retrieval/bm25) | [Ranker](information_retrieval/bm25/bm25.py) | [Worked example](information_retrieval/bm25/bm25.ipynb) | [Colab](https://colab.research.google.com/github/tangmz/ai_lab/blob/main/information_retrieval/bm25/bm25.ipynb) |
 | 02 · Semantic search | [Can you find coffee by searching for espresso?](https://www.mingzetang.dev/lab/information-retrieval/semantic-search) | [Encoder and scoring](information_retrieval/semantic_search/semantic_search.py) | [Worked example](information_retrieval/semantic_search/semantic_search.ipynb) | [Colab](https://colab.research.google.com/github/tangmz/ai_lab/blob/main/information_retrieval/semantic_search/semantic_search.ipynb) |
-| 03 · Retrieval evaluation | How do we know whether a search engine is actually good? (Article forthcoming) | [Evaluator](information_retrieval/retrieval_evaluation/) | [Worked example](information_retrieval/retrieval_evaluation/retrieval_evaluation.ipynb) | [Colab](https://colab.research.google.com/github/tangmz/ai_lab/blob/main/information_retrieval/retrieval_evaluation/retrieval_evaluation.ipynb) |
+| 03 · Retrieval evaluation | [How do we know whether a search engine is actually good?](https://www.mingzetang.dev/lab/information-retrieval/retrieval-evaluation) | [Evaluator](information_retrieval/retrieval_evaluation/) | [Worked example](information_retrieval/retrieval_evaluation/retrieval_evaluation.ipynb) | [Colab](https://colab.research.google.com/github/tangmz/ai_lab/blob/main/information_retrieval/retrieval_evaluation/retrieval_evaluation.ipynb) |
+| 04 · Retrieval benchmark | When does keyword search beat semantic search? (Article forthcoming) | [Benchmark](information_retrieval/retrieval_benchmark/) | [Worked example](information_retrieval/retrieval_benchmark/retrieval_benchmark.ipynb) | [Colab](https://colab.research.google.com/github/tangmz/ai_lab/blob/main/information_retrieval/retrieval_benchmark/retrieval_benchmark.ipynb) |
 
 ### Tutorial 01 · BM25
 
@@ -55,6 +56,7 @@ Activate with `.venv\Scripts\Activate.ps1` in PowerShell or `source .venv/bin/ac
     python -m pip install -r requirements-notebook.txt
     python -m pip install -r information_retrieval/semantic_search/requirements.txt
     python -m pip install -r information_retrieval/retrieval_evaluation/requirements.txt
+    python -m pip install -r information_retrieval/retrieval_benchmark/requirements.txt
     python -m pip check
     python -m jupyterlab
 
@@ -66,6 +68,7 @@ With all dependencies installed, run the full suite from the repository root.
     python -m unittest discover -s information_retrieval/semantic_search -v
     python -m unittest discover -s information_retrieval/retrieval_evaluation -v
     python information_retrieval/retrieval_evaluation/evaluate.py
+    python -m unittest discover -s information_retrieval/retrieval_benchmark -v
     python tools/verify_notebooks.py
 
 ## Maintaining a lesson
