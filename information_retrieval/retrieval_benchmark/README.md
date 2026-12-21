@@ -1,6 +1,6 @@
 # When does keyword search beat semantic search?
 
-[Module 01](../) · 01.04 · [Notebook](retrieval_benchmark.ipynb) · [Colab](https://colab.research.google.com/github/tangmz/ai_lab/blob/main/information_retrieval/retrieval_benchmark/retrieval_benchmark.ipynb) · [Previous experiment](https://www.mingzetang.dev/lab/information-retrieval/retrieval-evaluation)
+[Module 01](../) · 01.04 · [Article](https://www.mingzetang.dev/lab/information-retrieval/retrieval-benchmark) · [Notebook](retrieval_benchmark.ipynb) · [Colab](https://colab.research.google.com/github/tangmz/ai_lab/blob/main/information_retrieval/retrieval_benchmark/retrieval_benchmark.ipynb) · [Previous experiment](https://www.mingzetang.dev/lab/information-retrieval/retrieval-evaluation)
 
 Would you replace BM25 if a dense model found papers the lexical system missed? First count the losses in the other direction. The notebook starts from paired observations and runs offline. The two Python entry points below reproduce the retrieval itself.
 

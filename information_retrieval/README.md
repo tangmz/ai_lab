@@ -7,6 +7,6 @@ Start with four fictional Belfast listings, then ask what the order actually ach
 | 01.01 | [Why does BM25 prefer the shorter result?](https://www.mingzetang.dev/lab/information-retrieval/bm25) | [BM25](bm25/) |
 | 01.02 | [Can you find coffee by searching for espresso?](https://www.mingzetang.dev/lab/information-retrieval/semantic-search) | [Semantic search](semantic_search/) |
 | 01.03 | [How do we know whether a search engine is actually good?](https://www.mingzetang.dev/lab/information-retrieval/retrieval-evaluation) | [Retrieval evaluation](retrieval_evaluation/) |
-| 01.04 | When does keyword search beat semantic search? | [Retrieval benchmark](retrieval_benchmark/) · Article forthcoming |
+| 01.04 | [When does keyword search beat semantic search?](https://www.mingzetang.dev/lab/information-retrieval/retrieval-benchmark) | [Retrieval benchmark](retrieval_benchmark/) |
 
 [Curriculum](../CURRICULUM.md) · [Repository setup](../README.md)
