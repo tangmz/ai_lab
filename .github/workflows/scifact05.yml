@@ -1,0 +1,31 @@
+name: Reproduce SciFact candidate rankings
+on:
+  push:
+    branches: [validate-01-05]
+    paths: ['information_retrieval/hybrid_search/**', '.github/workflows/scifact05.yml']
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - run: |
+          python -m pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r information_retrieval/retrieval_benchmark/requirements.txt -r requirements-notebook.txt
+      - run: python -m information_retrieval.hybrid_search.candidates
+        env:
+          OMP_NUM_THREADS: '2'
+          MKL_NUM_THREADS: '2'
+          OPENBLAS_NUM_THREADS: '1'
+          TOKENIZERS_PARALLELISM: 'false'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-rankings
+          path: information_retrieval/hybrid_search/research
