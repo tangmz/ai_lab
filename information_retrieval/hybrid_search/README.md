@@ -2,7 +2,7 @@
 
 **01.05 · Hybrid search with Reciprocal Rank Fusion (RRF)**
 
-[Module](../) · [Previous lesson](../retrieval_benchmark/) · [Executed notebook](hybrid_search.ipynb) · [Colab](https://colab.research.google.com/github/tangmz/ai_lab/blob/main/information_retrieval/hybrid_search/hybrid_search.ipynb) · Website article forthcoming
+[Module](../) · [Previous lesson](../retrieval_benchmark/) · [Executed notebook](hybrid_search.ipynb) · [Colab](https://colab.research.google.com/github/tangmz/ai_lab/blob/main/information_retrieval/hybrid_search/hybrid_search.ipynb) · [Website article](https://www.mingzetang.dev/lab/information-retrieval/hybrid-search)
 
 If two engines agree on second place but disagree on first, which result should you show? Try the three-document example before examining the [measured results](results/summary.json).
 

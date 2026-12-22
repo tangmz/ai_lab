@@ -1,6 +1,6 @@
 # AI Engineering Lab editorial guidelines
 
-**Version 1.0 · Agreed 17 December 2026 · Ming Ze Tang**
+**Version 1.1 · Updated 22 December 2026 · Ming Ze Tang**
 
 [Curriculum](CURRICULUM.md) · [Website](https://www.mingzetang.dev/lab) · [Python repository](https://github.com/tangmz/ai_lab)
 
@@ -48,6 +48,14 @@ Record dataset version, split, source, query and document IDs, preprocessing, mo
 Run the notebook from a fresh kernel. Check hand calculations, edge cases and agreement with a trusted independent implementation. Explain tolerances. Record failures, disagreements and uncertainty. Never invent a result or change a reference fixture merely to make a test pass. Claims about significance require a defined comparison and appropriate uncertainty analysis.
 
 For handoff, provide the commit SHA, verified URLs, commands, test counts, environment, evidence files, findings and limits. If execution is blocked, identify exactly which outputs remain unverified. Keep the website article on hold until supporting evidence is available.
+
+## Make the evidence readable
+
+- Begin with a search a reader can reason about. Give the actual input, name the result and explain why moving it matters before introducing a metric. Carry that example through the calculation, interaction and reproducible code.
+- Introduce the dataset in everyday language. For SciFact a query is a claim to check, a document is a paper represented by its title and abstract, and a relevance judgement links a paper to a claim. Evidence can support or challenge a claim. Unjudged results receive no credit under this scoring convention. Their usefulness is unknown.
+- Lead with claim text and real paper titles in prose, controls, tables and figures. Place catalogue IDs in expandable source details or reproduction instructions. Explain how IDs differ from one-based ranks. Never ask readers to remember an ID to follow an example.
+- Join rankings by stable string ID to a verified, versioned catalogue. Verify the archive checksum, split, query text, judged pairs and all referenced IDs. Preserve source wording in the catalogue. Label paraphrases, excerpts and fictional examples. Link attribution and redistribution terms.
+- Let readers inspect an abstract on demand, trace the same paper across methods and distinguish a missing rank from an unjudged result. Provide an accessible text alternative for each visual encoding, usable controls on narrow screens and a recovery path for failed data loads.
 
 ## Voice and presentation
 
