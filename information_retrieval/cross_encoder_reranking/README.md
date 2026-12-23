@@ -1,6 +1,6 @@
 # Why retrieve 100 documents just to return five?
 
-[Module 01](../) · 01.06 · [Previous article](https://www.mingzetang.dev/lab/information-retrieval/hybrid-search) · [Notebook](reranking.ipynb) · [Colab](https://colab.research.google.com/github/tangmz/ai_lab/blob/main/information_retrieval/cross_encoder_reranking/reranking.ipynb) · Article forthcoming
+[Module 01](../) · 01.06 · [Previous article](https://www.mingzetang.dev/lab/information-retrieval/hybrid-search) · [Notebook](reranking.ipynb) · [Colab](https://colab.research.google.com/github/tangmz/ai_lab/blob/main/information_retrieval/cross_encoder_reranking/reranking.ipynb) · [Article](https://www.mingzetang.dev/lab/information-retrieval/cross-encoder-reranking)
 
 For the claim “Ribosomopathies have a low degree of cell and tissue specific pathology.” the paper *Ribosome-Mediated Specificity in Hox mRNA Translation and Vertebrate Tissue Patterning* moves from 39th to fourth. Does that rescue justify running the model on 100 papers for every claim?
 

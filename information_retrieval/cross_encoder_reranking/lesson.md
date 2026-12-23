@@ -1,5 +1,5 @@
 # Why retrieve 100 documents just to return five?
-**01.06 · Cross-encoder reranking** · [Previous lesson](https://www.mingzetang.dev/lab/information-retrieval/hybrid-search) · [Code and evidence](https://github.com/tangmz/ai_lab/tree/main/information_retrieval/cross_encoder_reranking)
+**01.06 · Cross-encoder reranking** · [Article](https://www.mingzetang.dev/lab/information-retrieval/cross-encoder-reranking) · [Previous lesson](https://www.mingzetang.dev/lab/information-retrieval/hybrid-search) · [Code and evidence](https://github.com/tangmz/ai_lab/tree/main/information_retrieval/cross_encoder_reranking)
 
 CLAIM_EXAMPLE
 
