@@ -59,3 +59,5 @@ The oracle knows all judgements and uses the full ideal denominator. It bounds r
 - [SciFact via BEIR](https://huggingface.co/datasets/BeIR/scifact) by Wadden et al. and Thakur et al. Claim extracts, derived rankings and adapted dataset material retain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Preserve attribution and mark modifications. Repository code uses [MIT](../../LICENSE). [Model terms](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41) apply separately.
 
 Sparse relevance labels cannot distinguish every useful paper from an irrelevant one. Neither performance on a single collection nor a parameter chosen after inspecting test results establishes superiority on another corpus.
+
+[Next experiment · Cross-encoder reranking](../cross_encoder_reranking/)

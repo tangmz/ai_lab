@@ -9,5 +9,6 @@ Start with four fictional Belfast listings, then ask what the order actually ach
 | 01.03 | [How do we know whether a search engine is actually good?](https://www.mingzetang.dev/lab/information-retrieval/retrieval-evaluation) | [Retrieval evaluation](retrieval_evaluation/) |
 | 01.04 | [When does keyword search beat semantic search?](https://www.mingzetang.dev/lab/information-retrieval/retrieval-benchmark) | [Retrieval benchmark](retrieval_benchmark/) |
 | 01.05 | Does combining keyword and semantic search improve retrieval? | [Hybrid search](hybrid_search/) · [Article](https://www.mingzetang.dev/lab/information-retrieval/hybrid-search) |
+| 01.06 | Why retrieve 100 documents just to return five? | [Cross-encoder reranking](cross_encoder_reranking/) · Article forthcoming |
 
 [Curriculum](../CURRICULUM.md) · [Repository setup](../README.md)

@@ -1,0 +1,5 @@
+-r ../../requirements-notebook.txt
+numpy==2.5.5
+torch==2.14.1
+transformers==5.27.1
+pytrec-eval-terrier==0.5.11
