@@ -45,3 +45,5 @@ Measured on an NVIDIA GeForce RTX 5060 Laptop GPU with FP32, batch 16, eight Tor
 - [Performance](results/performance.json) contains software versions, load and full-run seconds, warm observations and [median, P95] milliseconds. First-pass model loading used cached files.
 
 [Passage re-ranking with BERT](https://arxiv.org/abs/1901.04085) · [Model card and Apache 2.0 terms](https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2) · [SciFact data and CC BY-SA 4.0 attribution](../scifact/). The model was trained for MS MARCO ranking. Its logits are not evidence verdicts.
+
+[Next · Build a hybrid search engine](../hybrid_search_engine/)

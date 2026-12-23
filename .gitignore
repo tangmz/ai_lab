@@ -12,3 +12,4 @@ models--*/
 *.onnx
 pytorch_model*.bin
 *.pt
+/indexes/
